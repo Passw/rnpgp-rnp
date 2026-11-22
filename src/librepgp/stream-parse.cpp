@@ -30,6 +30,7 @@
 #include <stdio.h>
 #include <string.h>
 #include <string>
+#include <iterator>
 #include <vector>
 #include <time.h>
 #include <cinttypes>
